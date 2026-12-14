@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "playermovement",
+    "maps": [
+        {
+            "name": "move",
+            "id": "ddb823e4-1ee9-486f-b00c-93d5ea60abf6",
+            "actions": [
+                {
+                    "name": "New action",
+                    "type": "Value",
+                    "id": "e3cde81c-7c07-4eb5-a160-11b7037e4119",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "7dac9051-75ed-4bbd-9ab4-ca1ced98a488",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
