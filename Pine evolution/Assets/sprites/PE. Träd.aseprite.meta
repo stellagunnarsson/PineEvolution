@@ -129,7 +129,7 @@ ScriptedImporter:
   animatedSpriteImportData:
   - name: "PE. Tr\xE4d"
     originalName: 
-    pivot: {x: 0.5176471, y: -0.008333334}
+    pivot: {x: 0.5, y: 0}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -137,9 +137,9 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 85
-      height: 120
-    spriteID: f5fa774944fd71741ae4fa4181c81cb8
+      width: 70
+      height: 125
+    spriteID: b54d43fd3feb3934eb0af72f87a6067f
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -167,11 +167,11 @@ ScriptedImporter:
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
-        x: 1
-        y: 1
-        width: 85
-        height: 120
-      spriteId: f5fa774944fd71741ae4fa4181c81cb8
+        x: 10
+        y: 0
+        width: 70
+        height: 125
+      spriteId: b54d43fd3feb3934eb0af72f87a6067f
     linkedCells: []
     tileCells: []
     tileSetIndex: 0
@@ -182,4 +182,4 @@ ScriptedImporter:
   secondarySpriteTextures: []
   spritePackingTag: 
   canvasSize: {x: 90, y: 125}
-  previousTextureSize: {x: 128, y: 128}
+  previousTextureSize: {x: 128, y: 256}
